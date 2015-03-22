@@ -1,0 +1,1 @@
+/Users/hassankaraouni/Desktop/tipster.gif
